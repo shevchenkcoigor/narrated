@@ -6,6 +6,8 @@ on:
   # Also on main, so that pull requests can reuse its Rust cache.
   push:
     branches: [main]
+  # The merge queue waits for CI gate on the queued commit.
+  merge_group:
   workflow_dispatch:
 
 permissions:
